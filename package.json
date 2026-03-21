@@ -1,4 +1,6 @@
-﻿{
+{
+  "name": "qlychitieu-api",
+{
   "name": "qlychitieu-api",
   "version": "1.0.0",
   "type": "module",
@@ -12,6 +14,9 @@
     "express": "^4.19.2",
     "mysql2": "^3.11.0",
     "uuid": "^9.0.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
   },
   "devDependencies": {
     "nodemon": "^3.0.3"
